@@ -56,7 +56,7 @@ resource "azurerm_resource_group" "this" {
 
 module "avm_res_storage_storageaccount" {
   source  = "Azure/avm-res-storage-storageaccount/azurerm"
-  version = "0.11.0"
+  version = "0.11.2"
 
   location                      = azurerm_resource_group.this.location
   name                          = module.naming.storage_account.name_unique
